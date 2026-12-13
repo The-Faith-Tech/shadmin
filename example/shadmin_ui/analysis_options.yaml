@@ -12,6 +12,9 @@ analyzer:
     file_names: ignore
     constant_identifier_names: ignore
     non_constant_identifier_names: ignore
+  exclude:
+    - build/**
+    - web/**
 include: package:flutter_lints/flutter.yaml
 
 linter:
